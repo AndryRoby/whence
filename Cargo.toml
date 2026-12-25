@@ -1,0 +1,27 @@
+[package]
+name = "whence"
+version = "0.1.0"
+edition = "2021"
+description = "Where a downloaded Windows program came from, who signed it and whether it matches its GitHub release byte for byte."
+authors = ["ARLing s. r. o."]
+license = "MIT"
+publish = false
+build = "build.rs"
+
+# No third-party crates: only the standard library and Win32 through our own FFI.
+[dependencies]
+
+[lib]
+name = "whence"
+path = "src/lib.rs"
+
+[[bin]]
+name = "whence"
+path = "src/bin/whence.rs"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
