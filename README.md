@@ -17,6 +17,8 @@ Whence compares the download with the GitHub release, checks who signed it and s
 - Network: only `api.github.com`, and the certificate authority when you ask for a revocation check. The file, its hash
   and its path never leave your computer.
 
+> **Like it?** Whence is free and open source. If it saves you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/arling).
+
 ## Why Whence?
 
 | You want ... | Whence ... |
